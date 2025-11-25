@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Receptura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Receptura</h1>
+
+    <label for="jeloSelect">Izaberi jelo:</label>
+    <select id="jeloSelect"></select>
+
+    <form id="receptForm">
+        <label for="artikalSelect">Artikal:</label>
+        <select id="artikalSelect"></select>
+        <label for="kolicina">Količina:</label>
+        <input type="number" id="kolicina" placeholder="Unesi količinu u g" step="0.01" required>
+        <button type="submit">Dodaj u recepturu</button>
+    </form>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Artikal</th>
+                <th>Količina u g</th>
+                <th>Jedinica</th>
+                <th>Cena po jedinici</th>
+                <th>Akcije</th>
+            </tr>
+        </thead>
+        <tbody id="tabelaReceptura"></tbody>
+    </table>
+
+    <h3>Ukupna cena porcije: <span id="cenaPorcije">0</span> RSD</h3>
+    <a href="/index.html">Početna</a>
+
+    <script src="main.js"></script>
+</body>
+</html>

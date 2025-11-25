@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Jela</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Jela</h1>
+    <form id="jeloForm">
+        <input type="text" id="nazivJela" placeholder="Naziv jela" required>
+        <input type="text" id="opis" placeholder="Opis jela">
+        <input type="text" id="jedinicaJela" placeholder="Jedinica mere" required>
+        <input type="number" id="kolicinaPorcije" placeholder="Količina porcije (u g)" required>
+        <button type="submit">Dodaj jelo</button>
+    </form>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Naziv</th>
+                <th>Opis</th>
+                <th>Jedinica</th>
+                <th>Količina porcije (g)</th>
+                <th>Akcije</th>
+            </tr>
+        </thead>
+        <tbody id="tabelaJela"></tbody>
+    </table>
+    <a href="/index.html">Početna</a>
+
+    <script src="main.js"></script>
+</body>
+</html>

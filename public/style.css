@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 8px;
+    text-align: left;
+}
+.uputstvo-div {
+  border: 1px solid #ccc;
+  padding: 16px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  max-width: 400px;
+}
+
+.uputstvo-div h3 {
+  margin-top: 0;
+  color: #2d6a4f;
+}
+
+.uputstvo-div ul {
+  padding-left: 20px;
+}
+
+.uputstvo-div p {
+  margin-bottom: 0;
+  color: #555;
+}
+form input, form select, form button {
+    margin: 5px;
+    padding: 5px;
+}

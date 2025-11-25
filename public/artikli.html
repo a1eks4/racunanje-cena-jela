@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Artikli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Artikli</h1>
+    <form id="artForm">
+        <input type="text" id="naziv" placeholder="Naziv artikla" required>
+        <input type="text" id="jedinica" placeholder="Jedinica mere" required>
+        <input type="number" id="cena" placeholder="Cena po jedinici" required>
+        <button type="submit">Dodaj artikal</button>
+    </form>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Naziv</th>
+                <th>Jedinica</th>
+                <th>Cena</th>
+                <th>Akcije</th>
+            </tr>
+        </thead>
+        <tbody id="tabelaArtikli"></tbody>
+    </table>
+    <a href="/index.html">Početna</a>
+
+    <script src="main.js"></script>
+</body>
+</html>
